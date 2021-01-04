@@ -7,7 +7,11 @@
 ## Projects
 |       |       |       |
 | :---: | :---: | :---: |
-| <img src="/echopen-foundation/echolab_phantom/blob/main/look@me.jpg" alt="echolab_phantom" style="zoom:10%;" /> | xxx | xxx |
-| Phantom | xxx | xxx |
+| ![](/echopen-foundation/echolab_phantom/blob/main/look@me.jpg) | ![](/echopen-foundation/echolab_phantom/blob/main/look@me.jpg)| ![](/echopen-foundation/echolab_phantom/blob/main/look@me.jpg) |
+| Phantom | Phantom | Phantom |
+|       |       |       |
+|       |       |       |
+| ![](/echopen-foundation/echolab_phantom/blob/main/look@me.jpg) | ![](/echopen-foundation/echolab_phantom/blob/main/look@me.jpg)| ![](/echopen-foundation/echolab_phantom/blob/main/look@me.jpg) |
+| Phantom | Phantom | Phantom |
 
 ## Tools
