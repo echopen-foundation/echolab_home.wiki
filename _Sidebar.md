@@ -14,7 +14,7 @@
   * [Box](/echopen-foundation/echolab_box/wiki)
   * [Axis](/echopen-foundation/echolab_axis/wiki)
   * [Chuck](/echopen-foundation/echolab_chuck/wiki)
-* [Our tools](Software)
+* [Our tools](Home)
   * [FDM 3D Printer](Fdm3dPrinter)
   * [MSLA Resin 3D Printer](Msla3dPrinter)
   * [Laser Cutting Machine](LaserCuttingMachine)
