@@ -14,3 +14,7 @@
 
 
 ## Our Tools
+|       |       |       |
+| :---: | :---: | :---: |
+| [![FDM 3D Printer](/echopen-foundation/echolab_home/blob/main/docs/tool/vertex_3d/k8400.png)](Fdm3dPrinter) | [![MSLA Resin 3D Printer](/echopen-foundation/echolab_home/blob/main/docs/tool/mars_2_pro/mars_2_pro.jpg)](Msla3dPrinter) | [![Laser Cutting Machine](/echopen-foundation/echolab_home/blob/main/docs/tool/k40/k40.jpg)](LaserCuttingMachine)  |
+| [FDM 3D Printer](Fdm3dPrinter) | [MSLA Resin 3D Printer](Msla3dPrinter) |  [Laser Cutting Machine](LaserCuttingMachine) |
