@@ -7,12 +7,12 @@
 ## Projects
 |       |       |       |
 | :---: | :---: | :---: |
-| [![Phantom](/echopen-foundation/echolab_phantom/blob/main/look@me.jpg)](/echopen-foundation/echolab_phantom/wiki) | [![Box](/echopen-foundation/echolab_box/blob/main/look@me.jpg)](/echopen-foundation/echolab_box/wiki) | [![Axis](/echopen-foundation/echolab_axis/blob/main/look@me.jpg)](/echopen-foundation/echolab_axis/wiki)  |
-| [Phantom](/echopen-foundation/echolab_phantom/wiki) | [Box](/echopen-foundation/echolab_box/wiki) |  [Axis](/echopen-foundation/echolab_axis/wiki) |
+| [![Phantom](/echopen-foundation/echolab_phantom/blob/main/look@me.jpg)](/echopen-foundation/echolab_phantom/wiki) | [![Box](/echopen-foundation/echolab_box/blob/main/look@me.jpg)](/echopen-foundation/echolab_box/wiki) | [![Chuck](/echopen-foundation/echolab_chuck/blob/main/look@me.jpg)](/echopen-foundation/echolab_chuck/wiki) |
+| [Phantom](/echopen-foundation/echolab_phantom/wiki) | [Box](/echopen-foundation/echolab_box/wiki) | [Chuck](/echopen-foundation/echolab_chuck/wiki)  |
 |       |       |       |
 |       |       |       |
-| [![Chuck](/echopen-foundation/echolab_chuck/blob/main/look@me.jpg)](/echopen-foundation/echolab_chuck/wiki)      |       |       |
-| [Chuck](/echopen-foundation/echolab_chuck/wiki)       |       |       |
+| [![Axis](/echopen-foundation/echolab_axis/blob/main/look@me.jpg)](/echopen-foundation/echolab_axis/wiki)      |       |       |
+| [Axis](/echopen-foundation/echolab_axis/wiki)       |       |       |
 
 
 ## Our Tools
