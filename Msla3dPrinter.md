@@ -21,8 +21,24 @@ Although most people use them for rigging non-functional figurines it is a very 
 # The resins used
 ## Elegoo Water Washable Rapid Resin
 
+At the beginning we started with the safe "water washable" resin and we quickly obtained quite spectacular results..
+
+|   |   |   |
+|:-:|:-:|:-:|
+| ![](/echopen-foundation/echolab_home/blob/main/docs/tool/mars_2_pro/20201003_132208.jpg) | ![](/echopen-foundation/echolab_home/blob/main/docs/tool/mars_2_pro/20201003_132611.jpg) | ![](/echopen-foundation/echolab_home/blob/main/docs/tool/mars_2_pro/20210111_190913.jpg) |
+
+But we realized that the parts remained brittle and would break easily if dropped, which is normal for this kind of resin. 
+
+[ELEGOO Water Washable Rapid Resin LCD UV-Curing Resin for 3D Printers](https://www.elegoo.com/de/products/elegoo-water-washable-resin)
+
 ## Siraya Tech BLU
 
+We have therefore selected a resin with a good reputation for making technical and resilient parts.
 
+|   |   |   |
+|:-:|:-:|:-:|
+| ![](/echopen-foundation/echolab_home/blob/main/docs/tool/mars_2_pro/20201031_195852.jpg) | ![](/echopen-foundation/echolab_home/blob/main/docs/tool/mars_2_pro/20201206_104654.jpg) | ![](/echopen-foundation/echolab_home/blob/main/docs/tool/mars_2_pro/20201206_104132.jpg) |
+
+[Blu by Siraya Tech](https://siraya.tech/collections/europe/products/blu-by-siraya-tech-for-lcd-resin-printers-eu-1kg)
 
 # _WIP..._
