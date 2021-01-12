@@ -31,7 +31,7 @@ At the beginning we started with the safe "water washable" resin and we quickly 
 
 **WARNING**: _These settings are for our Elegoo Mars 2 Pro printer which has a monochrome LCD screen that allows much shorter exposure times than in the case of color LCD screens_.
 
-<p align="center"><img src="/echopen-foundation/echolab_home/blob/main/docs/tool/mars_2_pro/elegoo_water_washable_resin_settings.png" alt="elegoo_water_washable_resin_settings" width="75%" /></p>
+<p align="center"><img src="/echopen-foundation/echolab_home/blob/main/docs/tool/mars_2_pro/elegoo_water_washable_resin_settings.png" alt="elegoo_water_washable_resin_settings" width="800px" /></p>
 
 But we realized that the parts remained brittle and would break easily if dropped, which is normal for this kind of resin. 
 
@@ -48,7 +48,7 @@ We have therefore selected a resin with a good reputation for making technical a
 ### settings
 **WARNING**: _These settings are for our Elegoo Mars 2 Pro printer which has a monochrome LCD screen that allows much shorter exposure times than in the case of color LCD screens_.
 
-<p align="center"><img src="/echopen-foundation/echolab_home/blob/main/docs/tool/mars_2_pro/SirayaTech_BLU_settings.png" alt="SirayaTech_BLU_settings" width="75%" /></p>
+<p align="center"><img src="/echopen-foundation/echolab_home/blob/main/docs/tool/mars_2_pro/SirayaTech_BLU_settings.png" alt="SirayaTech_BLU_settings" width="800px" /></p>
 
 
 [Blu by Siraya Tech](https://siraya.tech/collections/europe/products/blu-by-siraya-tech-for-lcd-resin-printers-eu-1kg)
