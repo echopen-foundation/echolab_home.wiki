@@ -20,6 +20,6 @@
   * [Laser Cutting Machine](LaserCuttingMachine)
 
 ### Links
-* [echʘpen Foundation web site](http://www.echopen.org/)
+* [echʘpen Foundation web site](http://www.echopenfoundation.org/)
 
 ---
