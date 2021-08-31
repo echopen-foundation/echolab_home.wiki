@@ -12,7 +12,7 @@
 |       |       |       |
 |       |       |       |
 | [![Axis](/echopen-foundation/echolab_axis/blob/main/look@me.jpg)](/echopen-foundation/echolab_axis/wiki)      |  [![Axis](/echopen-foundation/echolab_target/blob/main/look@me_2x.jpg)](/echopen-foundation/echolab_target/wiki)     |       |
-| [Axis](/echopen-foundation/echolab_axis/wiki)       |  [Axis](/echopen-foundation/echolab_target/wiki)     |       |
+| [Axis](/echopen-foundation/echolab_axis/wiki)       |  [Target](/echopen-foundation/echolab_target/wiki)     |       |
 
 
 ## Our Tools
